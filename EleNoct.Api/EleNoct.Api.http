@@ -1,0 +1,6 @@
+@EleNoct.Api_HostAddress = http://localhost:5124
+
+GET {{EleNoct.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
